@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saad Mehmood: brand template</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&family=Schibsted+Grotesk:wght@400;500;600&family=Martian+Mono:wght@400&family=Noto+Nastaliq+Urdu:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261224a">
+<style>
+  .b-wrap { padding: 6rem var(--pad) 4rem; }
+  .b-title { font-size: var(--t-xl); font-weight: 600; letter-spacing: -0.05em; line-height: .9; margin: 1.5rem 0 1rem; }
+  .b-sec { display: grid; grid-template-columns: 1fr 2.4fr; gap: 1rem; padding: 3rem 0; border-top: 1px solid var(--line); }
+  .b-sec > .mono { padding-top: .3rem; }
+  .b-lead { font-size: var(--t-l); letter-spacing: -0.02em; line-height: 1.15; max-width: 30ch; }
+  .sw { display: grid; grid-template-columns: repeat(5, 1fr); gap: .6rem; }
+  .sw div { aspect-ratio: 1; border-radius: 6px; padding: .8rem; display: flex; flex-direction: column; justify-content: flex-end; border: 1px solid var(--line); }
+  .ty { display: grid; gap: 1.4rem; }
+  .ty .row { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; align-items: baseline; border-bottom: 1px solid var(--line); padding-bottom: 1.2rem; }
+  .refs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+  .ref { background: var(--ink-2); border-radius: 6px; padding: 1.3rem; display: grid; gap: .6rem; }
+  .ref h4 { font-size: 1.4rem; font-weight: 500; letter-spacing: -0.03em; }
+  .ref p { color: var(--bone-dim); font-size: .98rem; }
+  .ref a:hover { color: var(--signal); }
+  .voice { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .voice div { padding: 1.2rem; border: 1px solid var(--line); border-radius: 6px; }
+  .voice ul { list-style: none; display: grid; gap: .5rem; margin-top: .8rem; }
+  .motion { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+  .motion div { background: var(--ink-2); border-radius: 6px; padding: 1.2rem; }
+  .bar { height: 4px; background: var(--signal); margin: 1.2rem 0 .8rem; transform-origin: left; animation: ease 2.4s var(--ease) infinite; }
+  @keyframes ease { 0% { transform: scaleX(0); } 60%,100% { transform: scaleX(1); } }
+  @media (max-width: 860px) { .b-sec, .refs, .voice, .motion { grid-template-columns: 1fr; } .sw { grid-template-columns: repeat(2,1fr); } }
+</style>
+</head>
+<body>
+<header class="nav lbl">
+  <div><a href="index.html">← Saad Mehmood</a><br><span class="dim">Brand template v1</span></div>
+  <span class="nav-mid dim">Tokens live in styles.css</span>
+  <div class="nav-right"><span class="dim">Dec 2026</span></div>
+</header>
+
+<main class="b-wrap">
+  <span class="lbl signal">Brand template</span>
+  <h1 class="b-title">Two voices,<br>one person.</h1>
+  <p class="b-lead dim">The brand is built on Saad's own line: <span style="color:var(--bone)">AI talks, code decides.</span> Every page speaks in two voices: an expressive designer voice and a precise engineer voice. A switch lets visitors flip between them.</p>
+
+  <div class="b-sec">
+    <span class="lbl dim">01 · Concept</span>
+    <div class="voice">
+      <div><span class="lbl signal">Design voice</span><h3 style="font-size:var(--t-l);font-weight:500;letter-spacing:-.03em;margin-top:.6rem">Big, warm, confident type.</h3>
+        <ul class="dim"><li>Bricolage Grotesque for big type</li><li>Schibsted Grotesk for body + labels</li><li>Bone on ink, lots of air</li><li>Motion that eases out, never bounces</li></ul></div>
+      <div style="font-family:var(--f-mono)"><span class="lbl signal" style="font-family:var(--f-mono)">Code voice</span><h3 style="font-size:1.4rem;font-weight:400;margin-top:.6rem">Mono, labelled, gridded.</h3>
+        <ul class="dim" style="font-size:.85rem"><li>Martian Mono, only in Code mode</li><li>Dashed outlines + tag labels</li><li>32px grid shows through</li></ul></div>
+    </div>
+  </div>
+
+  <div class="b-sec">
+    <span class="lbl dim">02 · Colour</span>
+    <div>
+      <div class="sw">
+        <div style="background:var(--ink)"><span class="lbl">Ink</span><span class="lbl dim">#0E0E0C</span></div>
+        <div style="background:var(--ink-2)"><span class="lbl">Ink 2</span><span class="lbl dim">#181816</span></div>
+        <div style="background:var(--bone);color:var(--ink)"><span class="lbl">Bone</span><span class="lbl">#EFEAE0</span></div>
+        <div style="background:var(--bone-dim);color:var(--ink)"><span class="lbl">Bone dim</span><span class="lbl">#A8A397</span></div>
+        <div style="background:var(--signal);color:var(--ink)"><span class="lbl">Signal</span><span class="lbl">#FF4D1C</span></div>
+      </div>
+      <p class="dim" style="margin-top:1rem;max-width:60ch">One accent only. Signal marks what is decided, live or clickable: the "code" column, links, the cursor of attention. Never use it for large fills except hover states.</p>
+    </div>
+  </div>
+
+  <div class="b-sec">
+    <span class="lbl dim">03 · Type</span>
+    <div class="ty">
+      <div class="row"><span class="lbl dim">Display / 600</span><span style="font-size:var(--t-xl);font-weight:600;letter-spacing:-.06em;line-height:.9">Saad</span></div>
+      <div class="row"><span class="lbl dim">Heading / 500</span><span style="font-size:var(--t-l);font-weight:500;letter-spacing:-.03em">Things I designed, then made real.</span></div>
+      <div class="row"><span class="lbl dim">Body / Schibsted 400</span><span class="dim">Models are great at messy input. Anything that matters gets checked by plain code.</span></div>
+      <div class="row"><span class="lbl dim">Label / Schibsted 500</span><span class="lbl">(01) Selected work, 2024 to 2026</span></div>
+      <div class="row"><span class="lbl dim">Code mode / Martian</span><span style="font-family:var(--f-mono);font-size:.8rem">&lt;h1&gt; name</span></div>
+      <div class="row"><span class="lbl dim">Urdu / accent</span><span style="font-family:var(--f-urdu);font-size:2.4rem;color:var(--signal);line-height:1.8">سعد</span></div>
+    </div>
+  </div>
+
+  <div class="b-sec">
+    <span class="lbl dim">04 · Motion</span>
+    <div class="motion">
+      <div><span class="lbl">Ease</span><div class="bar"></div><span class="lbl dim">cubic-bezier(.22,1,.36,1)</span></div>
+      <div><span class="lbl">Reveal</span><p class="dim" style="margin-top:.8rem">Letters rise out of a mask; blocks fade up 40px over 1s.</p></div>
+      <div><span class="lbl">Follow</span><p class="dim" style="margin-top:.8rem">Previews trail the cursor with 0.12 easing, tilted −3°.</p></div>
+    </div>
+  </div>
+
+  <div class="b-sec">
+    <span class="lbl dim">05 · References</span>
+    <div class="refs">
+      <div class="ref"><span class="lbl signal">Awwwards nominee</span><h4><a href="https://konrad.design" target="_blank" rel="noopener">konrad.design ↗</a></h4>
+        <p>Taken: warm near-black with grain, a giant wordmark, a three-column mono header (name · pitch · CTA), "available for projects" status. The skateboard carrying the work is the kind of signature idea we answer with the Design ⇄ Code switch.</p></div>
+      <div class="ref"><span class="lbl signal">Awwwards nominee</span><h4><a href="https://shahstudios.xyz" target="_blank" rel="noopener">Shah Studios ↗</a></h4>
+        <p>Taken: full-bleed name set huge across the hero with the role beside it, a tiny mono nav (index · info · archive). Shows how far type alone can carry a portfolio.</p></div>
+      <div class="ref"><span class="lbl signal">Pattern</span><h4>Index list + hover preview</h4>
+        <p>A common move on award-winning folios: work as a numbered text list, with a floating image that follows the cursor. It keeps the page fast and typographic while still showing visuals.</p></div>
+      <div class="ref"><span class="lbl signal">Your own work</span><h4>Shifa · Backchannel · Rushmore</h4>
+        <p>Your READMEs already have a voice: short, plain, confident ("AI talks, code decides"). The copy on the site keeps that tone, and Mount Rushmore's GSAP/Three.js craft sets the motion bar.</p></div>
+    </div>
+  </div>
+
+  <div class="b-sec">
+    <span class="lbl dim">06 · Writing</span>
+    <div class="voice">
+      <div><span class="lbl signal">Do</span><ul class="dim"><li>Short sentences. Say what it does.</li><li>Name who decides: AI or code.</li><li>Real numbers: 41ms, 50% fewer params.</li></ul></div>
+      <div><span class="lbl">Don't</span><ul class="dim"><li>"Passionate", "innovative", "pixel-perfect"</li><li>Skill bars or percentages for skills</li><li>Emoji in headings (stickers are fine)</li><li>Tracked mono caps for every label</li></ul></div>
+    </div>
+  </div>
+</main>
+</body>
+</html>

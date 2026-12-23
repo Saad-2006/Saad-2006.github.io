@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saad Mehmood: designer who ships code</title>
+<meta name="description" content="Saad Mehmood: designer and developer from Lahore. Interfaces with taste, systems with rules.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&family=Schibsted+Grotesk:wght@400;500;600&family=Martian+Mono:wght@400&family=Noto+Nastaliq+Urdu:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261224a">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <a href="#" class="brand-tag" aria-label="Back to top">Designer <span class="x">×</span> Developer</a>
+  <ul class="nav-mid lbl">
+    <li><a href="#work">Work</a></li>
+    <li><a href="#play">Playground</a></li>
+    <li><a href="#school">Academics</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="loc" title="My local time">
+      <svg class="pin" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 22s7-6.4 7-12a7 7 0 1 0-14 0c0 5.6 7 12 7 12z" fill="var(--signal)"/><circle cx="12" cy="10" r="2.6" fill="var(--ink)"/></svg>
+      <span class="city">Lahore, PK</span>
+      <span class="clock" id="clock" aria-live="off">--:--:--</span>
+      <span class="tz">GMT+5</span>
+    </div>
+    <button class="switch" id="modeSwitch" aria-pressed="false" aria-label="Switch to code view" title="Design / Code  (press /)">
+      <span class="sw-ghost g-pen" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3 L18.5 12.5 L15.5 20 H8.5 L5.5 12.5 Z"/><path d="M12 3 V11"/><circle cx="12" cy="12.6" r="1.6"/><path d="M8 20 V22 H16 V20"/></svg></span>
+      <span class="sw-ghost g-code" aria-hidden="true">&lt;/&gt;</span>
+      <span class="sw-knob" aria-hidden="true"><span class="k-pen"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3 L18.5 12.5 L15.5 20 H8.5 L5.5 12.5 Z"/><path d="M12 3 V11"/><circle cx="12" cy="12.6" r="1.6"/><path d="M8 20 V22 H16 V20"/></svg></span><span class="k-code">&lt;/&gt;</span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" data-tag="<section.hero>">
+  <p class="hero-intro rv" data-tag="<p> tagline">
+    I design the interface, then I build the system under it. <em>AI talks, code decides.</em>
+  </p>
+  <h1 class="hero-name" data-tag="<h1> name" aria-label="Saad" style="position:relative">
+    <span class="mask"><span class="ch">S</span><span class="ch">a</span><span class="ch">a</span><span class="ch">d</span></span>
+    <span class="hero-urdu" lang="ur" aria-hidden="true">سعد</span>
+    <span class="sticker" style="right:3%;top:22%">friendly neighbourhood dev 🕷</span>
+    <span class="sticker s2" style="right:20%;bottom:4%">ships on weekends</span>
+  </h1>
+  <div class="hero-foot lbl">
+    <span><span class="dot"></span>Open to internships, 2027</span>
+    <span class="dim">Software Engineering at FAST NUCES, Lahore</span>
+    <a href="#work" class="signal">Scroll to the work ↓</a>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Interface design</span><i>✦</i><span>Three.js + GSAP</span><i>✦</i><span>Scroll stories</span><i>✦</i><span>Applied AI</span><i>✦</i><span>Node + Docker</span><i>✦</i><span>PyTorch</span><i>✦</i><span>C++</span><i>✦</i>
+    <span>Interface design</span><i>✦</i><span>Three.js + GSAP</span><i>✦</i><span>Scroll stories</span><i>✦</i><span>Applied AI</span><i>✦</i><span>Node + Docker</span><i>✦</i><span>PyTorch</span><i>✦</i><span>C++</span><i>✦</i>
+  </div>
+</div>
+
+<!-- ============ WORK INDEX ============ -->
+<section id="work">
+  <div class="sec-head">
+    <span class="sec-num" aria-hidden="true">01</span>
+    <span class="sec-kicker">Selected work</span>
+    <h2 class="rv" data-tag="<h2>">Things I designed,<br>then made real.</h2>
+    <span class="sec-meta">2024 — 2026</span>
+  </div>
+
+  <ul class="work-list" data-tag="<ul.work-list> hover me">
+    <li class="work-item"><a href="https://shifa-silk.vercel.app" target="_blank" rel="noopener" data-pv="shifa">
+      <span class="lbl dim">01</span><h3>Shifa</h3>
+      <p>Lab reports explained in English, Urdu or Roman Urdu. AI reads the report; plain code checks every value and decides how urgent it is.</p>
+      <span class="lbl tags dim">Healthcare AI, TS<br>Live ↗</span></a></li>
+    <li class="work-item"><a href="https://saad-2006.github.io/Mount-Rushmore-OOP/" target="_blank" rel="noopener" data-pv="rushmore">
+      <span class="lbl dim">02</span><h3>Mount Rushmore of OOP</h3>
+      <p>Started as a 2:32 AM note in summer break: what if the four OOP pillars were carved into Mount Rushmore? Click a face, warp into its world.</p>
+      <span class="lbl tags dim">Three.js, GSAP<br>Live ↗</span></a></li>
+    <li class="work-item"><a href="https://saad-2006.github.io/Miles-Morales/" target="_blank" rel="noopener" data-pv="miles">
+      <span class="lbl dim">03</span><h3>Miles Morales</h3>
+      <p>A Spider-Verse fan site in 48 hours, vanilla HTML, CSS and JS: a GTA-style reveal loader, halftone comic panels and a spray-paint cursor.</p>
+      <span class="lbl tags dim">Fan site, JS<br>Live ↗</span></a></li>
+    <li class="work-item"><a href="https://github.com/Saad-2006/backchannel" target="_blank" rel="noopener" data-pv="backchannel">
+      <span class="lbl dim">04</span><h3>Backchannel</h3>
+      <p>Built in 24 hours. Two AI envoys negotiate a deal; a no-AI Python Clerk sits between them. First real run: a deal in six rounds, and neither side saw the other's number.</p>
+      <span class="lbl tags dim">Hackathon, Python<br>Agents</span></a></li>
+    <li class="work-item"><a href="https://rce-engine-production.up.railway.app/" target="_blank" rel="noopener" data-pv="rce">
+      <span class="lbl dim">05</span><h3>RCE Engine</h3>
+      <p>How do LeetCode and HackerRank run your code safely? I built one to find out: C++ and Python in isolated Docker containers, history in PostgreSQL, a live feed of submissions.</p>
+      <span class="lbl tags dim">Node, Docker<br>Live ↗</span></a></li>
+    <li class="work-item"><a href="https://github.com/Saad-2006/Air-Math" target="_blank" rel="noopener" data-pv="airmath">
+      <span class="lbl dim">06</span><h3>Air-Math</h3>
+      <p>Write a sum in the air in front of a webcam and get the answer. My own CNN reads the symbols.</p>
+      <span class="lbl tags dim">CV, PyTorch<br>In progress</span></a></li>
+  </ul>
+</section>
+
+<!-- floating hover preview -->
+<div class="preview" id="preview" aria-hidden="true">
+  <div data-id="shifa"><img src="https://raw.githubusercontent.com/Saad-2006/Shifa/main/docs/screenshots/dark-report-card.png" alt=""></div>
+  <div data-id="rushmore" class="pv-type" style="background:#07080b"><div class="pv-big" style="font-weight:300;font-size:4.4rem">I · II · III · IV</div></div>
+  <div data-id="miles"><img src="assets/miles-morales.jpg" alt="" style="object-position:55% 40%"></div>
+  <div data-id="research"><img src="assets/ai-research-booklet.jpg" alt=""></div>
+  <div data-id="cert"><img src="assets/flip-the-switch-certificate.jpg" alt="" style="object-fit:contain;background:#fff"></div>
+  <div data-id="backchannel" class="pv-type" style="background:#1b120e"><div><div class="pv-big">$ ••••<span style="color:var(--signal)">.</span></div><br>Clerk: offer relayed, limit hidden</div></div>
+  <div data-id="rce" class="pv-type" style="background:#0b130e;color:#3ddc84"><div style="font-family:'Martian Mono',monospace;font-size:.72rem;line-height:1.8">$ g++ main.cpp<br>✓ exited 0 · 41ms<br>janitor: 3 files purged</div></div>
+  <div data-id="airmath" class="pv-type" style="background:#171617"><div class="pv-big">8×7<span style="color:var(--signal)">=56</span></div></div>
+</div>
+
+<!-- ============ FEATURE ============ -->
+<section>
+  <div class="sec-head">
+    <span class="sec-num" aria-hidden="true">02</span>
+    <span class="sec-kicker">Case study</span>
+    <h2 class="rv" data-tag="<h2>">Shifa: the AI reads,<br>the code decides.</h2>
+    <a class="sec-meta signal" href="https://shifa-silk.vercel.app" target="_blank" rel="noopener">Open live ↗</a>
+  </div>
+  <div class="feature">
+    <div class="feature-media rv" data-tag="<figure> screens">
+      <img src="https://raw.githubusercontent.com/Saad-2006/Shifa/main/docs/screenshots/chat.png" alt="Shifa chat screen" loading="lazy">
+      <img src="https://raw.githubusercontent.com/Saad-2006/Shifa/main/docs/screenshots/dark-report-card.png" alt="Shifa report card in dark mode" loading="lazy">
+      <img src="https://raw.githubusercontent.com/Saad-2006/Shifa/main/docs/screenshots/emergency.png" alt="Shifa emergency detection" loading="lazy">
+    </div>
+    <div class="feature-copy">
+      <div>
+        <h3>A family sends a photo of a lab report. Shifa says what it means, and how urgent it is, in their language.</h3>
+      </div>
+      <table class="split-tbl" data-tag="<table> who does what">
+        <tr><td class="dim">Read the report</td><td>AI</td></tr>
+        <tr><td class="dim">Check every value</td><td class="signal">Code</td></tr>
+        <tr><td class="dim">Decide urgency</td><td class="signal">Code</td></tr>
+        <tr><td class="dim">Explain in Urdu</td><td>AI</td></tr>
+        <tr><td class="dim">Verify no number changed</td><td class="signal">Code</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRINCIPLES ============ -->
+<section id="about">
+  <div class="sec-head">
+    <span class="sec-num" aria-hidden="true">03</span>
+    <span class="sec-kicker">How I work</span>
+    <h2 class="rv" data-tag="<h2>">Half designer, half engineer.<br>Both at once.</h2>
+    <span></span>
+  </div>
+  <div class="principles">
+    <div class="principle rv"><span class="lbl signal">01</span><h4>Taste is a spec.</h4><p>Type, motion and spacing get decided as carefully as the API. If it feels off, it's a bug.</p></div>
+    <div class="principle rv"><span class="lbl signal">02</span><h4>AI talks, code decides.</h4><p>Models are great at messy input. Anything that matters, a limit, a danger value, a number, gets checked by plain code.</p></div>
+    <div class="principle rv"><span class="lbl signal">03</span><h4>Ship, then sharpen.</h4><p>Hackathons, live demos, deployed engines. I'd rather show a working thing than describe a perfect one.</p></div>
+  </div>
+</section>
+
+<!-- ============ PLAYGROUND ============ -->
+<section id="play">
+  <div class="sec-head">
+    <span class="sec-num" aria-hidden="true">04</span>
+    <span class="sec-kicker">Playground</span>
+    <h2 class="rv" data-tag="<h2>">Experiments,<br>clones and toys.</h2>
+    <a class="sec-meta" href="https://github.com/Saad-2006" target="_blank" rel="noopener">All on GitHub ↗</a>
+  </div>
+  <div class="play">
+    <a class="tile rv" href="https://spideysenses.netlify.app/" target="_blank" rel="noopener" data-tag="<a.tile>">
+      <img class="art" src="assets/spideysenses.jpg" alt="" loading="lazy" style="opacity:.9;inset:auto 0 0 0;height:150%;object-position:50% 100%"><div class="shade"></div>
+      <span class="lbl dim">HTML + CSS only</span><h5>SpideySenses</h5>
+    </a>
+    <a class="tile rv" href="https://saad-2006.github.io/cyberfiction/" target="_blank" rel="noopener">
+      <img class="art" src="https://raw.githubusercontent.com/Saad-2006/cyberfiction/main/male0001.png" alt="" loading="lazy"><div class="shade"></div>
+      <span class="lbl dim">Canvas image sequence</span><h5>Cyberfiction</h5>
+    </a>
+    <a class="tile rv" href="https://saad-2006.github.io/Two-Good-Co/" target="_blank" rel="noopener">
+      <div class="art art-twogood">TWO<br>GOOD<br>CO.</div><div class="shade"></div>
+      <span class="lbl dim" style="color:#555">Built in 2 days, GSAP</span><h5>Two Good Co</h5>
+    </a>
+    <a class="tile rv" href="https://saad-2006.github.io/html-css-experiments/" target="_blank" rel="noopener">
+      <div class="art art-rings"><span style="width:40%;aspect-ratio:1"></span><span style="width:62%;aspect-ratio:1;animation-delay:.4s"></span><span style="width:84%;aspect-ratio:1;animation-delay:.8s"></span></div>
+      <span class="lbl dim">3D carousel, marquee, cards</span><h5>CSS lab</h5>
+    </a>
+    <a class="tile rv" href="https://saad-2006.github.io/js-experiments/" target="_blank" rel="noopener">
+      <div class="art"><span class="art-eq">{<b>js</b>}</span></div>
+      <span class="lbl dim">Typer, mouse mover, search</span><h5>JS lab</h5>
+    </a>
+    <a class="tile rv" href="https://github.com/Saad-2006/node-remote-task-manager" target="_blank" rel="noopener">
+      <div class="art art-term">PID   CMD<br>412   node<br>977   chrome<br><span style="color:var(--signal)">kill -9 977 ✓</span></div>
+      <span class="lbl dim">Node, OS</span><h5>Remote Task Manager</h5>
+    </a>
+    <a class="tile rv" href="https://github.com/Saad-2006/chess-oop" target="_blank" rel="noopener">
+      <div class="art art-grid"><span class="art-eq">♞<b>.</b></span></div>
+      <span class="lbl dim">C++, en passant included</span><h5>Console chess</h5>
+    </a>
+    <a class="tile rv" href="brand.html">
+      <div class="art art-halftone"><span class="art-eq" style="color:var(--ink)">Aa<b>.</b></span></div>
+      <span class="lbl" style="color:#555">This site</span><h5 style="color:var(--ink)">Brand book</h5>
+    </a>
+  </div>
+</section>
+
+<!-- ============ ACADEMICS ============ -->
+<section id="school">
+  <div class="sec-head">
+    <span class="sec-num" aria-hidden="true">05</span>
+    <span class="sec-kicker">Academics</span>
+    <h2 class="rv" data-tag="<h2>">School, research<br>and hackathons.</h2>
+    <span></span>
+  </div>
+  <ul class="acad" data-tag="<ul.acad>">
+    <li class="rv course-row">
+      <span class="lbl dim">2024 to 2028</span>
+      <div>
+        <h3>BS Software Engineering</h3>
+        <p>FAST NUCES, Lahore. Currently in the 5th semester.</p>
+        <!-- TODO: add CGPA / dean's list if you want them public -->
+        <div class="chips"><span>Data Structures</span><span>Algorithms</span><span>Artificial Intelligence</span><span>Software Design &amp; Architecture</span><span>Software Construction &amp; Development</span></div>
+      </div>
+      <span class="lbl right dim">Lahore</span>
+    </li>
+    <li class="rv medal-row">
+      <span class="lbl dim">2025</span>
+      <div>
+        <h3>Two semesters, two medals</h3>
+        <p>3rd position in Spring 2025, then 2nd position in Fall 2025, at FAST.</p>
+      </div>
+      <span class="lbl right signal">Hover to wear them</span>
+    </li>
+    <li class="rv" data-pv="research" data-pv-wide data-pv-ratio="1100 / 687">
+      <span class="lbl dim">Fall 2026</span>
+      <div>
+        <h3>Research: one CNN, two worlds</h3>
+        <p>AI2002, R&amp;D track. Does one shared ResNet50 trunk hold up on skin lesions and vehicles at once? Half the parameters; it held on vehicles and dropped on skin, with confidence intervals to prove it.</p>
+      </div>
+      <a class="lbl right signal" href="https://github.com/Saad-2006/F26-8-shared-cnn" target="_blank" rel="noopener">Report ↗</a>
+    </li>
+    <li class="rv" data-pv="shifa">
+      <span class="lbl dim">2026</span>
+      <div>
+        <h3>AIEF 4th International AI Championship</h3>
+        <p>AI in Healthcare category, with Shifa.</p>
+      </div>
+      <a class="lbl right signal" href="https://shifa-silk.vercel.app" target="_blank" rel="noopener">Shifa ↗</a>
+    </li>
+    <li class="rv" data-pv="cert" data-pv-wide data-pv-ratio="1100 / 777">
+      <span class="lbl dim">2026</span>
+      <div>
+        <h3>Flip the Switch hackathon</h3>
+        <p>Run by WeMakeDevs and DevTools Academy, powered by Switch AI, 4 to 7 November 2026. Track 01, Best Business Workflow, as team Context Switch: Backchannel, built in 24 hours.</p>
+      </div>
+      <a class="lbl right signal" href="https://youtu.be/8SV46XGqTIU" target="_blank" rel="noopener">Demo ↗</a>
+    </li>
+  </ul>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="sec-head">
+    <span class="sec-num" aria-hidden="true">06</span>
+    <span class="sec-kicker">Contact</span>
+    <h2 class="rv" style="grid-column:2">Got a product that needs a designer <em class="signal" style="font-style:normal">and</em> an engineer?</h2>
+    <span></span>
+  </div>
+  <a class="contact-big" href="mailto:hmehmood180@gmail.com" data-tag="<a> mailto">Let's talk <span class="arrow">→</span></a>
+  <footer class="foot lbl">
+    <span class="dim">© 2026 Saad Mehmood</span>
+    <ul>
+      <li><a href="https://github.com/Saad-2006" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/saad-designs/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="brand.html">Brand</a></li>
+    </ul>
+    <span class="dim">Designed and built by me</span>
+  </footer>
+</section>
+</main>
+
+<div class="course-cluster" id="courseCluster" aria-hidden="true"><span class="cc cc0">Data Structures</span><span class="cc cc1">Algorithms</span><span class="cc cc2">Artificial Intelligence</span><span class="cc cc3">Software Design &amp; Architecture</span><span class="cc cc4">Software Construction &amp; Development</span></div>
+
+<!-- medal cursor (academics) -->
+<div class="medal-cursor" id="medalCursor" aria-hidden="true">
+  <svg viewBox="0 0 120 150" width="120" height="150">
+    <g class="m m-bronze">
+      <path d="M22 0 L42 0 L54 52 L40 58 Z" fill="#2f55d4"/><path d="M62 0 L42 0 L34 52 L48 58 Z" fill="#e8402a"/>
+      <circle cx="44" cy="82" r="27" fill="#a8643a"/><circle cx="44" cy="82" r="21" fill="#cd8a57" stroke="#8a4f2a" stroke-width="2"/>
+      <text x="44" y="91" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="600" font-size="26" fill="#5a2f15">3</text>
+    </g>
+    <g class="m m-silver">
+      <path d="M64 6 L84 6 L96 62 L82 68 Z" fill="#e8402a"/><path d="M104 6 L84 6 L76 62 L90 68 Z" fill="#2f55d4"/>
+      <circle cx="86" cy="94" r="29" fill="#9aa1a8"/><circle cx="86" cy="94" r="23" fill="#d9dee2" stroke="#7d858c" stroke-width="2"/>
+      <text x="86" y="104" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="600" font-size="28" fill="#4a5158">2</text>
+    </g>
+  </svg>
+</div>
+
+<script src="main.js?v=20261224a"></script>
+</body>
+</html>
