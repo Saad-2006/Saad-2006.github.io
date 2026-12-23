@@ -106,7 +106,8 @@ if (cluster && courseRow) {
         const wob = Math.sin(t * 1.6 + i * 1.3) * 6;
         pos[i].x += (tx + offsets[i][0] - pos[i].x) * k;
         pos[i].y += (ty + offsets[i][1] + wob - pos[i].y) * k;
-        c.style.transform = `translate(${pos[i].x}px, ${pos[i].y}px) rotate(${Math.sin(t + i) * 4}deg)`;
+        const x = Math.min(Math.max(pos[i].x, 8), innerWidth - c.offsetWidth - 8);   // keep chips on screen (phones)
+        c.style.transform = `translate(${x}px, ${pos[i].y}px) rotate(${Math.sin(t + i) * 4}deg)`;
       });
     }
     requestAnimationFrame(loop);
@@ -117,4 +118,50 @@ if (cluster && courseRow) {
     live = true; cluster.classList.add('show');
   });
   courseRow.addEventListener('mouseleave', () => { cluster.classList.remove('show'); });
+}
+
+// Mobile menu
+const menuBtn = document.getElementById('menuBtn');
+if (menuBtn) {
+  const open = (on) => {
+    document.body.classList.toggle('menu-open', on);
+    menuBtn.setAttribute('aria-expanded', on);
+    menuBtn.querySelector('.mb-lbl').textContent = on ? 'Close' : 'Menu';
+  };
+  menuBtn.addEventListener('click', () => open(!document.body.classList.contains('menu-open')));
+  document.querySelectorAll('#mobileMenu a').forEach((a) => a.addEventListener('click', () => open(false)));
+  addEventListener('keydown', (e) => { if (e.key === 'Escape') open(false); });
+}
+
+// Touch screens have no hover: tapping an Academics row "peeks" its pop-up for a few seconds.
+if (matchMedia('(hover: none)').matches) {
+  let current = null, timer = 0;
+  const close = () => { if (current) current.dispatchEvent(new MouseEvent('mouseleave')); current = null; };
+  document.querySelectorAll('.acad li').forEach((li) => {
+    li.addEventListener('click', (e) => {
+      if (e.target.closest('a')) return;                       // real links still just open
+      e.stopPropagation();
+      close(); clearTimeout(timer);
+      const x = innerWidth / 2 - (li.classList.contains('course-row') ? 30 : 0), y = e.clientY;
+      dispatchEvent(new MouseEvent('mousemove', { clientX: x, clientY: y }));
+      li.dispatchEvent(new MouseEvent('mouseenter', { clientX: x, clientY: y }));
+      current = li;
+      timer = setTimeout(close, 2800);
+    });
+  });
+  addEventListener('click', close);
+  addEventListener('scroll', () => { if (current) { clearTimeout(timer); close(); } }, { passive: true });
+}
+
+// Narrow phones: the clock pill moves from the top bar into the menu panel (and back on wider screens)
+const locEl = document.querySelector('.loc');
+const navRight = document.querySelector('.nav-right');
+const menuFoot = document.querySelector('.mobile-menu .mm-foot');
+if (locEl && navRight && menuFoot) {
+  const mq = matchMedia('(max-width: 520px)');
+  const place = () => {
+    if (mq.matches) menuFoot.before(locEl);
+    else navRight.prepend(locEl);
+  };
+  place(); mq.addEventListener('change', place);
 }
