@@ -484,3 +484,16 @@ body.menu-open .mobile-menu li:nth-child(4) a { transition-delay: .15s; }
   .mobile-menu .loc { align-self: flex-start; height: 38px; font-size: .9rem; margin-bottom: 1.2rem; }
   .mobile-menu .loc .city, .mobile-menu .loc .tz { display: inline; }
 }
+
+/* Code mode on phones: mono is wider, so tighten the bar and the big name */
+@media (max-width: 520px) {
+  body.code .hero-name { font-size: 29vw; }
+  body.code .brand-tag { font-size: .8rem; letter-spacing: -0.02em; }
+  body.code .menu-btn { padding: 0 .7rem; }
+  body.code .menu-btn .mb-lbl { display: none; }
+  body.code .contact-big { font-size: 15vw; }
+  body.code h2 { font-size: min(11.5vw, 41.6px); }
+  .sec-head { grid-template-columns: minmax(0, 1fr); }
+  body.code .tile h5 { font-size: min(4vw, 1.35rem); letter-spacing: -0.07em; }
+}
+@media (max-width: 380px) { .menu-btn .mb-lbl { display: none; } .menu-btn { padding: 0 .7rem; } }
